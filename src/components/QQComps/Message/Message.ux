@@ -53,6 +53,7 @@
                     <div style="background-color: #fff;width:100%;height:1px"></div>
                     <text class="reply-1">查看{{$item.data.content.length}}条转发消息</text>
                 </div>
+                <text elif="{{$item.type === 'markdown'}}">{{$item.data.summary??$item.data.content}}</text>
                 <text elif="{{$item.type !== 'reply'}}">[该消息暂不支持显示]</text>
             </div>
         </div>
