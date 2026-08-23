@@ -65,6 +65,9 @@ export function getMessagesPreview(msg: Messages[]) {
                 break;
             case MessageType.reply:
                 break;
+            case MessageType.markdown:
+                preview += m.data.summary ?? m.data.content ?? "[markdown]"
+                break;
             default:
                 preview += `[${m.type}]`;
         }
