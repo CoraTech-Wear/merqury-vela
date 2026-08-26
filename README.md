@@ -5,7 +5,7 @@
   <img src="https://astrobox.online/goab/en/white.svg">
 </a>
 
-Works with [NapCatQQ](https://napneko.github.io/)
+Works with [NapCatQQ](https://napneko.github.io/) Or [SnowLuma](https://snowluma.github.io/)
 
 交流: [QQ群](https://qm.qq.com/q/tpOnEHXyRa)
 
@@ -22,7 +22,7 @@ Works with [NapCatQQ](https://napneko.github.io/)
  - 私聊/群聊文字消息收发
  - 表端服务器配置修改
  - 图片消息收发(支持无图模式, 默认外显文字提升聊天时滑动流畅度与运行压力)
-
+ - 兼容SnowLuma
 ## TODO
 
  - 图片管理(下载/图库)

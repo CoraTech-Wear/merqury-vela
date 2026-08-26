@@ -52,7 +52,8 @@ export enum MessageType{
     forward = "forward",
     reply = "reply",
     record = "record",
-    json = "json"
+    json = "json",
+    markdown = "markdown"
 }
 
 export interface NapCatResponse<T>{
